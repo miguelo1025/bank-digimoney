@@ -1,12 +1,10 @@
-// CSRDashboard.jsx
-import React, { useState, useEffect } from 'react';
+import { useState } from 'react';
 import { 
   Search, Phone, Mail, MapPin, Clock, AlertTriangle, 
-  CheckCircle, XCircle, ArrowUp, ArrowRight, User,
-  CreditCard, DollarSign, Shield, Settings, FileText
+  XCircle, ArrowUp, User,
+  CreditCard, Settings, FileText
 } from 'lucide-react';
 
-// CSRDashboardData.js
 export const csrDashboardData = {
   // Current CSR session info
   csrInfo: {

@@ -1,11 +1,11 @@
-import React, { useState, useEffect } from 'react';
+import { useState } from 'react';
 import { 
   Search, User, FileText, TrendingUp, AlertTriangle, 
   CheckCircle, XCircle, Clock, DollarSign, Calendar,
   Upload, Download, Mail, Phone, Eye, Edit,
   BarChart3, PieChart, ArrowUp, ArrowDown, Filter,
   CreditCard, Building, Home, Car, GraduationCap,
-  Shield, Flag, MessageSquare, Paperclip, Star, MapPin,Briefcase,Users
+  Shield, Flag, MessageSquare, MapPin,Briefcase,Users
 } from 'lucide-react';
 
 const LoanOfficerDashboard = () => {
@@ -986,17 +986,7 @@ const NewApplicationModal = ({ isOpen, onClose }) => {
     alert('Export Report feature - would generate and download report');
   };
   
-  const handleRiskReview = () => {
-    console.log('Opening risk review...');
-    // Implementation for risk review
-    // You could filter and show only high-risk applications
-    setFilterStatus('flagged');
-    setActiveTab('risk');
-    alert('Risk Review - Switching to Risk Assessment tab with flagged applications');
-  };
-
   // Filter applications
-// NEW - KEEP THIS ONE
 const filteredApplications = loanOfficerData.loanApplications.filter(app => {
   // First filter by status and loan type
   const statusMatch = filterStatus === 'all' || app.status.toLowerCase().includes(filterStatus.toLowerCase());
